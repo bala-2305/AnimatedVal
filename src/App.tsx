@@ -421,7 +421,7 @@ export default function App() {
 
         {/* Footer */}
         <footer className="mt-24 pb-12 text-rose-400/60 text-sm font-medium">
-          Made with love &bull; 2026
+          Made by bala &bull; 2026
         </footer>
       </main>
 
